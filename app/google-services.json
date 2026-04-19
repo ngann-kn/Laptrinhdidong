@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "803228598180",
+    "project_id": "usermanager-98c43",
+    "storage_bucket": "usermanager-98c43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:803228598180:android:d17929a11d7b65eec88b31",
+        "android_client_info": {
+          "package_name": "com.example.usermanagerfirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATHDxnE1NiVwS1rCxOAwJwRDfDgYOz6ZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
